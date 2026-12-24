@@ -44,6 +44,7 @@ button{width:100%;margin-top:28px;background:#0b2c5c;color:#fff;font-size:20px;f
 footer{background:#0b2c5c;color:#cfe2ff;text-align:center;padding:30px;font-size:15px;line-height:1.7}
 </style></head><body>
 <header><div class="marque"><div class="badge">D</div><div><div class="nom">DÉPANNAGE <span>LLC</span></div><div class="slogan">Un coup de pouce aujourd hui pour avancer demain</div></div></div><nav><a>Accueil</a><a>Comment ça marche</a><a>Demande d emprunt</a><a>Contact</a></nav></header>
+<div style="background:#ffb703;color:#12263a;text-align:center;padding:14px 20px;font-size:20px;font-weight:bold">Appelez nous : <a href="tel:+18172072107" style="color:#12263a;text-decoration:none">817 207 2107</a> &nbsp;·&nbsp; <a href="tel:+14696573614" style="color:#12263a;text-decoration:none">469 657 3614</a></div>
 <div class="hero"><h1>Un emprunt simple, rapide et clair</h1><p>Vous avez besoin d argent maintenant ? Dépannage LLC vous prête de 5 $ à 500 $, à 15 % d intérêt, avec un remboursement simple après deux semaines.</p><a class="btn">Faire ma demande</a></div>
 <div style="text-align:center;padding:38px 20px 6px"><img src="flyer.jpg" alt="Dépannage Business, emprunt de 5 $ à 500 $, 15 % d intérêt, à rembourser dans les 2 semaines" style="max-width:520px;width:100%;border-radius:14px;box-shadow:0 8px 30px rgba(11,44,92,.25)"></div>
 <div class="bandeau"><div><b>5 $ à 500 $</b><span>Montants offerts</span></div><div><b>15 %</b><span>Intérêt</span></div><div><b>2 semaines</b><span>Délai de remboursement</span></div></div>
@@ -57,20 +58,34 @@ footer{background:#0b2c5c;color:#cfe2ff;text-align:center;padding:30px;font-size
 </div>
 <div style="padding:0 30px 10px"><div class="propos"><h2>À propos de Dépannage LLC</h2><p>Dépannage LLC est une entreprise d emprunts à court terme reconnue pour la clarté de ses conditions. Un seul engagement : vous savez dès le premier jour combien vous empruntez, combien vous rembourserez, et à quelle date. Pas de surprise, pas de frais cachés.</p></div></div>
 <div class="section"><h2>Formulaire de demande d emprunt</h2><div class="formwrap">
-<form action="https://formsubmit.co/akadi770@gmail.com" method="POST">
+<form action="https://formsubmit.co/contact@factnews.cd" method="POST">
 <input type="hidden" name="_subject" value="Nouvelle demande d emprunt, Dépannage LLC">
 <input type="hidden" name="_template" value="table">
-<input type="hidden" name="_cc" value="laetitiakikongi@yahoo.com">
+<input type="hidden" name="_cc" value="akadi770@gmail.com,laetitiakikongi@yahoo.com">
 <label>Nom</label><input name="Nom" required placeholder="Votre nom">
 <label>Post nom</label><input name="Post nom" placeholder="Votre post nom">
 <label>Adresse</label><input name="Adresse" required placeholder="Numéro, rue, ville, code postal">
 <label>Numéro de téléphone</label><input name="Téléphone" required placeholder="Votre numéro de téléphone">
 <label>Montant à emprunter</label><select name="Montant"><option>5 $</option><option>25 $</option><option>50 $</option><option>100 $</option><option>150 $</option><option>200 $</option><option>250 $</option><option>300 $</option><option>400 $</option><option selected>500 $</option></select>
-<label>Signature du demandeur</label><div class="sigbox"><span class="effacer">Effacer</span><span class="x">✕</span><div class="ligne"></div></div>
+<label>Signature du demandeur</label><div class="sigbox"><canvas id="sigpad" style="width:100%;height:118px;display:block;touch-action:none;cursor:crosshair"></canvas><span class="x">✕</span><div class="ligne"></div><span class="effacer" id="effacer" style="cursor:pointer;text-decoration:underline">Effacer</span></div><input type="hidden" name="Signature" id="sigdata">
 <label>Date</label><input name="Date" placeholder="JJ / MM / AAAA">
 <button type="submit">Envoyer ma demande à Dépannage LLC</button>
 </form>
 <p class="note">En envoyant ce formulaire, vous acceptez d être contacté par Dépannage LLC au sujet de votre demande.</p>
 </div></div>
-<footer>© 2026 Dépannage LLC · Tous droits réservés<br>Emprunts à court terme · Le remboursement se fait deux semaines après l emprunt, intérêt inclus.<br>Contactez nous dès aujourd hui : 817 207 2107<br>« Un coup de pouce aujourd hui pour avancer demain »</footer>
+<footer>© 2026 Dépannage LLC · Tous droits réservés<br>Emprunts à court terme · Le remboursement se fait deux semaines après l emprunt, intérêt inclus.<br>Contactez nous dès aujourd hui : 817 207 2107 · 469 657 3614<br>« Un coup de pouce aujourd hui pour avancer demain »</footer>
+<script>
+(function(){
+var c=document.getElementById('sigpad'),x=c.getContext('2d'),draw=false;
+function fit(){var r=c.getBoundingClientRect();c.width=r.width;c.height=118;x.lineWidth=2.2;x.lineCap='round';x.strokeStyle='#12263a';}
+fit();window.addEventListener('resize',fit);
+function pos(e){var r=c.getBoundingClientRect();return{x:(e.clientX-r.left)*(c.width/r.width),y:(e.clientY-r.top)*(c.height/r.height)};}
+c.addEventListener('pointerdown',function(e){draw=true;var p=pos(e);x.beginPath();x.moveTo(p.x,p.y);c.setPointerCapture(e.pointerId);});
+c.addEventListener('pointermove',function(e){if(!draw)return;var p=pos(e);x.lineTo(p.x,p.y);x.stroke();});
+c.addEventListener('pointerup',function(){draw=false;});
+c.addEventListener('pointerleave',function(){draw=false;});
+document.getElementById('effacer').addEventListener('click',function(){x.clearRect(0,0,c.width,c.height);});
+document.querySelector('form').addEventListener('submit',function(){try{document.getElementById('sigdata').value=c.toDataURL('image/png');}catch(e){}});
+})();
+</script>
 </body></html>
