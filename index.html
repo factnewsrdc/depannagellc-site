@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'DejaVu Sans',Arial,sans-serif}
+body{background:#f4f7fb;color:#12263a}
+header{background:#0b2c5c;color:#fff;padding:20px 48px;display:flex;justify-content:space-between;align-items:center}
+.marque{display:flex;align-items:center;gap:16px}
+.badge{width:62px;height:62px;border-radius:14px;background:#ffb703;color:#0b2c5c;font-size:36px;font-weight:bold;display:flex;align-items:center;justify-content:center;box-shadow:0 3px 10px rgba(0,0,0,.3)}
+.nom{font-size:30px;font-weight:bold;letter-spacing:1px;line-height:1.1}
+.nom span{color:#4da3ff}
+.slogan{font-size:14px;color:#a9c8f5;letter-spacing:.5px}
+nav{font-size:17px}
+nav a{color:#dbe9ff;text-decoration:none;margin-left:28px}
+.hero{background:linear-gradient(135deg,#0b2c5c,#1256a0);color:#fff;padding:64px 48px;text-align:center}
+.hero h1{font-size:46px;margin-bottom:18px}
+.hero p{font-size:21px;color:#d7e8ff;max-width:820px;margin:0 auto 30px}
+.btn{display:inline-block;background:#ffb703;color:#12263a;font-weight:bold;font-size:20px;padding:16px 38px;border-radius:8px;text-decoration:none}
+.bandeau{display:flex;justify-content:center;gap:56px;background:#fff;padding:30px 20px;border-bottom:1px solid #dde6f2}
+.bandeau div{text-align:center}
+.bandeau b{display:block;font-size:28px;color:#0b2c5c}
+.bandeau span{font-size:15px;color:#5a6b80}
+.section{max-width:1060px;margin:0 auto;padding:54px 30px}
+.section h2{font-size:32px;color:#0b2c5c;text-align:center;margin-bottom:34px}
+.etapes{display:flex;gap:22px}
+.etape{flex:1;background:#fff;border:1px solid #dde6f2;border-radius:12px;padding:26px 20px;text-align:center}
+.etape .num{width:46px;height:46px;border-radius:50%;background:#1256a0;color:#fff;font-size:22px;font-weight:bold;line-height:46px;margin:0 auto 14px}
+.etape h3{font-size:19px;margin-bottom:8px;color:#0b2c5c}
+.etape p{font-size:15px;color:#5a6b80;line-height:1.5}
+.exemple{background:#eaf3ff;border:2px solid #1256a0;border-radius:14px;padding:30px;text-align:center;margin-top:44px}
+.exemple .gros{font-size:34px;font-weight:bold;color:#0b2c5c}
+.exemple p{font-size:17px;color:#33506e;margin-top:8px}
+.propos{background:#fff;border:1px solid #dde6f2;border-radius:14px;padding:34px 40px;max-width:1060px;margin:0 auto}
+.propos h2{font-size:28px;color:#0b2c5c;margin-bottom:14px;text-align:center}
+.propos p{font-size:17px;line-height:1.65;color:#33506e;text-align:center}
+.formwrap{background:#fff;border:1px solid #dde6f2;border-radius:14px;padding:38px;max-width:640px;margin:0 auto}
+label{display:block;font-size:16px;font-weight:bold;color:#0b2c5c;margin:18px 0 7px}
+input,select{width:100%;padding:14px;font-size:17px;border:1px solid #b9c9dd;border-radius:8px;background:#fbfdff}
+button{width:100%;margin-top:28px;background:#0b2c5c;color:#fff;font-size:20px;font-weight:bold;padding:16px;border:none;border-radius:8px;cursor:pointer}
+.note{font-size:13px;color:#7a8aa0;text-align:center;margin-top:14px}
+.sigbox{border:1.5px solid #b9c9dd;border-radius:8px;background:#fbfdff;height:120px;position:relative}
+.sigbox .x{position:absolute;left:16px;bottom:14px;font-size:22px;color:#7a8aa0}
+.sigbox .ligne{position:absolute;left:52px;right:18px;bottom:24px;border-bottom:2px solid #33506e}
+.sigbox .effacer{position:absolute;top:8px;right:12px;font-size:12px;color:#7a8aa0}
+footer{background:#0b2c5c;color:#cfe2ff;text-align:center;padding:30px;font-size:15px;line-height:1.7}
+</style></head><body>
+<header><div class="marque"><div class="badge">D</div><div><div class="nom">DÉPANNAGE <span>LLC</span></div><div class="slogan">Un coup de pouce aujourd hui pour avancer demain</div></div></div><nav><a>Accueil</a><a>Comment ça marche</a><a>Demande d emprunt</a><a>Contact</a></nav></header>
+<div class="hero"><h1>Un emprunt simple, rapide et clair</h1><p>Vous avez besoin d argent maintenant ? Dépannage LLC vous prête de 5 $ à 500 $, à 15 % d intérêt, avec un remboursement simple après deux semaines.</p><a class="btn">Faire ma demande</a></div>
+<div style="text-align:center;padding:38px 20px 6px"><img src="flyer.jpg" alt="Dépannage Business, emprunt de 5 $ à 500 $, 15 % d intérêt, à rembourser dans les 2 semaines" style="max-width:520px;width:100%;border-radius:14px;box-shadow:0 8px 30px rgba(11,44,92,.25)"></div>
+<div class="bandeau"><div><b>5 $ à 500 $</b><span>Montants offerts</span></div><div><b>15 %</b><span>Intérêt</span></div><div><b>2 semaines</b><span>Délai de remboursement</span></div></div>
+<div class="section"><h2>Comment ça marche chez Dépannage LLC</h2><div class="etapes">
+<div class="etape"><div class="num">1</div><h3>Remplissez le formulaire</h3><p>Nom, post nom, adresse, téléphone et le montant souhaité.</p></div>
+<div class="etape"><div class="num">2</div><h3>Nous vous appelons</h3><p>L équipe de Dépannage LLC valide votre demande avec vous par téléphone.</p></div>
+<div class="etape"><div class="num">3</div><h3>Recevez votre argent</h3><p>Vous recevez le montant convenu, sans paperasse compliquée.</p></div>
+<div class="etape"><div class="num">4</div><h3>Remboursez à 2 semaines</h3><p>Vous remboursez le montant plus l intérêt, en un seul paiement.</p></div>
+</div>
+<div class="exemple"><div class="gros">Exemple : 500 $ empruntés = 575 $ à rembourser</div><p>Après deux semaines. Aucun frais caché : le montant total est connu dès le départ.</p></div>
+</div>
+<div style="padding:0 30px 10px"><div class="propos"><h2>À propos de Dépannage LLC</h2><p>Dépannage LLC est une entreprise d emprunts à court terme reconnue pour la clarté de ses conditions. Un seul engagement : vous savez dès le premier jour combien vous empruntez, combien vous rembourserez, et à quelle date. Pas de surprise, pas de frais cachés.</p></div></div>
+<div class="section"><h2>Formulaire de demande d emprunt</h2><div class="formwrap">
+<form action="https://formsubmit.co/akadi770@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="Nouvelle demande d emprunt, Dépannage LLC">
+<input type="hidden" name="_template" value="table">
+<label>Nom</label><input name="Nom" required placeholder="Votre nom">
+<label>Post nom</label><input name="Post nom" placeholder="Votre post nom">
+<label>Adresse</label><input name="Adresse" required placeholder="Numéro, rue, ville, code postal">
+<label>Numéro de téléphone</label><input name="Téléphone" required placeholder="Votre numéro de téléphone">
+<label>Montant à emprunter</label><select name="Montant"><option>5 $</option><option>25 $</option><option>50 $</option><option>100 $</option><option>150 $</option><option>200 $</option><option>250 $</option><option>300 $</option><option>400 $</option><option selected>500 $</option></select>
+<label>Signature du demandeur</label><div class="sigbox"><span class="effacer">Effacer</span><span class="x">✕</span><div class="ligne"></div></div>
+<label>Date</label><input name="Date" placeholder="JJ / MM / AAAA">
+<button type="submit">Envoyer ma demande à Dépannage LLC</button>
+</form>
+<p class="note">En envoyant ce formulaire, vous acceptez d être contacté par Dépannage LLC au sujet de votre demande.</p>
+</div></div>
+<footer>© 2026 Dépannage LLC · Tous droits réservés<br>Emprunts à court terme · Le remboursement se fait deux semaines après l emprunt, intérêt inclus.<br>Contactez nous dès aujourd hui : 817 207 2107<br>« Un coup de pouce aujourd hui pour avancer demain »</footer>
+</body></html>
